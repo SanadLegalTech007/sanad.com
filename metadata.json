@@ -1,0 +1,11 @@
+{
+  "name": "سند | SANAD",
+  "description": "منصة قانونية جزائرية متقدمة تعتمد على الذكاء الاصطناعي، توفر استشارات قانونية، محاكاة للمحاكم الافتراضية، ومتابعة فورية للجريدة الرسمية.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
